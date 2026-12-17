@@ -72,11 +72,9 @@ I focus on building **robust backend architectures** that scale effortlessly, re
 
 ### 📊 GitHub Stats
 
-> 💡 **ملاحظة:** استبدل `YOUR_USERNAME` باسم المستخدم الخاص بك على GitHub لتظهر إحصائياتك الحية.
-
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00a8cc&icon_color=00a8cc" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00a8cc" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kr1ty&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00a8cc&icon_color=00a8cc" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kr1ty&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00a8cc" />
 </div>
 
 ---
